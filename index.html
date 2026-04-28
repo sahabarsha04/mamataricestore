@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Mamata Rice Store</title>
+  <link rel="shortcut icon" type="image/x-icon" href="elements/trans-logo2.png">
+  <!-- Google Fonts & simple CSS reset -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero-section">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <div class="rice-grain-icon"> <img src="elements/trans-logo2.png" alt="Mamata Rice Store Logo" width="120px" height="120px"></div>
+    <h1 class="shop-name">Mamata Rice Store</h1>
+    <p class="tagline">Authentic · Aromatic · Every Grain of Trust</p>
+    <div class="contact-strip">
+        <span>Prop. - Aniket Saha</span>
+      <span>📞 7076925958</span>
+      <span>✉️ aniketsaha707692@gmail.com</span>
+      <span>🌐 www.mamataricestore.com</span>
+      <span>📍 Bandar, Raiganj, Uttar Dinajpur-733134, WB</span>
+    </div>
+    <div class="social-buttons-header">
+      <a href="https://www.instagram.com/mamata.rice.shop?utm_source=qr&igsh=M3JjanUwdXp1MGwz" target="_blank" class="btn-instagram">Instagram</a>
+      <a href="https://www.facebook.com/share/1Gq5ZV4CTy/" target="_blank" class="btn-facebook">Facebook</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- About section with rice theme story -->
+  <section class="about-rice">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>Grain of <span class="highlight">Excellence</span></h2>
+          <p>For generations, Mamata Rice Store has been the heart of Raiganj, delivering premium quality rice that defines every meal. From aromatic Basmati to daily classic parboiled rice, our grains are sourced directly from trusted farmers, cleaned and stored with modern care. Taste the tradition, feel the purity.</p>
+          <div class="quality-icons">
+            <div>🌾 100% Pure</div>
+            <div>⚖️ Fair Trade</div>
+            <div>🍚 No Artificial Color</div>
+            <div>🚚 Fresh Delivery</div>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="elements/about.png" alt="about mamata rice store" class="about-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- why choose us / rice varieties -->
+  <section class="rice-varieties">
+    <div class="container">
+      <h2>Our Premium <span>Rice Collection</span></h2>
+      <div class="variety-cards">
+        <div class="card">
+          <div class="card-icon">🌾</div>
+          <h3>Govind Bhog</h3>
+          <p>Short-grain, aromatic & sweet – festive delight.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌾</div>
+          <h3>Basmati</h3>
+          <p>Long slender grains, unmatched fragrance.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌾</div>
+          <h3>Parboiled Rice</h3>
+          <p>Nutritious, firm, ideal for daily cooking.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌾</div>
+          <h3>Tulaipanji</h3>
+          <p>Soft texture, rich taste – family favorite.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & location info mirror card details -->
+  <section class="contact-info-section">
+    <div class="container contact-container">
+      <div class="info-card">
+        <h3><span></span> Get in Touch</h3>
+        <ul>
+          <li><strong>📞 Phone:</strong> 7076925958</li>
+          <li><strong>📧 Email:</strong> aniketsaha707692@gmail.com</li>
+          <li><strong>🌐 Website:</strong> www.mamataricestore.com</li>
+          <li><strong>📍 Address:</strong> Bandar, Raiganj, Uttar Dinajpur, West Bengal</li>
+        </ul>
+      </div>
+      <div class="qr-wrapper">
+        <div class="qr-item">
+          <p><strong>Instagram</strong> QR</p>
+          <div class="qr-placeholder" id="insta-qr-code">
+           <img src="elements/insta qr.jpeg" alt="Instagram QR Code">
+          </div>
+          <a href="https://www.instagram.com/mamata.rice.shop?utm_source=qr&igsh=M3JjanUwdXp1MGwz" target="_blank" class="qr-link">@MAMATA.RICE.SHOP</a>
+        </div>
+        <div class="qr-item">
+          <p><strong>Facebook</strong> QR</p>
+          <div class="qr-placeholder">
+            <img src="elements/fb qr.jpeg" alt="Facebook QR Code">
+          </div>
+          <a href="https://www.facebook.com/share/1Gq5ZV4CTy/" target="_blank" class="qr-link">Mamata Rice Store FB</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer with 10 shop images gallery -->
+<footer class="shop-footer">
+  <div class="container">
+    <div class="gallery-title">
+      <h3> shop moments & our rice world</h3>
+      <p>Behind the grains — glimpse of Mamata Rice Store</p>
+    </div>
+    <div class="image-gallery" id="imageGallery">
+      <!-- 10 images dynamically via JS but static grid items  -->
+      <!-- each image will be generated by javascript but we can predefine placeholders with rice theme -->
+    </div>
+    <div class="footer-bottom">
+      <div class="social-links-footer">
+        <a href="https://www.instagram.com/mamata.rice.shop?utm_source=qr&igsh=M3JjanUwdXp1MGwz" target="_blank" class="footer-social"><span></span> Instagram</a>
+        <a href="https://www.facebook.com/share/1Gq5ZV4CTy/" target="_blank" class="footer-social"><span></span> Facebook</a>
+      </div>
+      <p>© 2026 Mamata Rice Store — Quality that nourishes families | Raiganj, Bandar, Uttar Dinajpur-733134, WB</p>
+      <p class="handcraft">🌾 Every grain handpicked with care 🌾</p>
+      <p class="handcraft">Developed by CodeWithB — All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
